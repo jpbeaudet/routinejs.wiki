@@ -140,8 +140,9 @@ Usage
 Here is an example of how to use Router.js:
 
 javascriptCopy code
+```
 
-`const { Routine, SubRoutine, Promise, Evaluator } = require('router');
+const { Routine, SubRoutine, Promise, Evaluator } = require('router');
 
 const routine1 = new Routine(new Evaluator(() => true))
   .then(() => console.log('Routine 1 succeeded'))
@@ -161,4 +162,5 @@ const subRoutine2 = new SubRoutine(new Evaluator(() => true))
   .then(() => console.log('Sub-routine 2 succeeded'))
   .catch(() => console.log('Sub-routine 2 failed'));
 
-const promise`
+const promise
+```
